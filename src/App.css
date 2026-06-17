@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  background: #fafafa;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+  z-index: 10;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+/* 탭 메뉴 */
+.tabs {
+  display: flex;
+  gap: 8px;
+  position: sticky;
+  top: 57px;
+  background: #fafafa;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  z-index: 9;
+  overflow-x: auto;
+}
+
+.tab {
+  flex: 0 0 auto;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  background: #fff;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.tab:hover {
+  background: #f0f0f0;
+}
+
+.tab.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* 피드 리스트 (텍스트만) */
+.feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 16px;
+}
+
+.feed-item {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.feed-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.created-at {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.content {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* 댓글 영역 */
+.comment-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #fafbfc;
+  border-radius: 10px;
+  box-shadow: 4px 0 8px rgba(0, 0, 0, 0.06);
+}
+
+.comment-title {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #888;
+}
+
+.comment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comment {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.comment-username {
+  font-weight: 600;
+  margin-right: 6px;
+  color: #1a1a1a;
+}
+
+.comment-text {
+  color: #555;
+}
+
+/* 댓글 입력창 */
+.comment-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  outline: none;
+}
+
+.comment-input:focus {
+  border-color: #1a1a1a;
+}
+
+.comment-submit {
+  flex: 0 0 auto;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.comment-submit:hover {
+  background: #333;
+}
